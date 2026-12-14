@@ -1,1 +1,49 @@
 ﻿* { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: "Segoe UI", Arial, sans-serif; line-height: 1.6; background: #f0f4f8; color: #1e293b; padding: 24px; } .container { max-width: 960px; margin: 0 auto; background: #fff; border: 1px solid #cbd5e1; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 25px rgba(15,23,42,.08); } #main-header { background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #fff; padding: 32px 24px; text-align: center; } #main-header h1 { font-size: 28px; margin-bottom: 6px; } nav ul { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; list-style: none; margin-top: 18px; } nav a { color: #fff; text-decoration: none; padding: 6px 14px; border: 1px solid rgba(255,255,255,.35); border-radius: 20px; transition: .2s; } nav a:hover, nav a:focus { background: #fff; color: #1e3a8a; outline: none; } .grid-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 24px; padding: 24px; } .card { background: #f8fafc; border: 1px solid #e2e8f0; border-left: 4px solid #2563eb; border-radius: 8px; padding: 18px; margin-bottom: 18px; } h2 { color: #1e3a8a; margin-bottom: 10px; font-size: 20px; } ul { padding-left: 20px; } li { margin-bottom: 6px; } a[href^="mailto:"] { color: #2563eb; font-weight: 600; text-decoration: none; } a[href^="mailto:"]:hover { text-decoration: underline; } footer { background: #0f172a; color: #cbd5e1; text-align: center; padding: 20px; font-size: 14px; } @media (max-width: 768px) { body { padding: 10px; } .grid-layout { grid-template-columns: 1fr; } nav ul { flex-direction: column; align-items: center; } }
+
+#theme-toggle { margin-top: 14px; padding: 8px 16px; border-radius: 20px; border: 1px solid #fff; background: rgba(255,255,255,0.15); color: #fff; cursor: pointer; font-weight: 600; }
+#theme-toggle:hover { background: #fff; color: #1e3a8a; }
+.comment-card { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 12px; margin-bottom: 10px; }
+.comment-email { font-size: 13px; color: #2563eb; margin-bottom: 4px; }
+.modal-overlay { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.65); justify-content: center; align-items: center; z-index: 1000; }
+.modal-overlay.open { display: flex; }
+.modal-box { background: #fff; color: #1e293b; padding: 24px; border-radius: 12px; width: 90%; max-width: 440px; box-shadow: 0 20px 40px rgba(0,0,0,0.25); }
+.modal-box input, .modal-box textarea { width: 100%; padding: 10px; margin: 6px 0 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+.btn-submit { background: #2563eb; color: #fff; border: none; padding: 10px 18px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+.btn-close { background: #e2e8f0; color: #1e293b; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; }
+body.dark-theme { background: #0f172a; color: #e2e8f0; }
+body.dark-theme .container { background: #1e293b; border-color: #334155; }
+body.dark-theme .card, body.dark-theme .comment-card, body.dark-theme .modal-box { background: #0f172a; border-color: #334155; color: #e2e8f0; }
+body.dark-theme h2 { color: #60a5fa; }
+
+#theme-toggle { margin-top: 14px; padding: 8px 16px; border-radius: 20px; border: 1px solid #fff; background: rgba(255,255,255,0.15); color: #fff; cursor: pointer; font-weight: 600; }
+#theme-toggle:hover { background: #fff; color: #1e3a8a; }
+.comment-card { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 12px; margin-bottom: 10px; }
+.comment-email { font-size: 13px; color: #2563eb; margin-bottom: 4px; }
+.modal-overlay { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.65); justify-content: center; align-items: center; z-index: 1000; }
+.modal-overlay.open { display: flex; }
+.modal-box { background: #fff; color: #1e293b; padding: 24px; border-radius: 12px; width: 90%; max-width: 440px; box-shadow: 0 20px 40px rgba(0,0,0,0.25); }
+.modal-box input, .modal-box textarea { width: 100%; padding: 10px; margin: 6px 0 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+.btn-submit { background: #2563eb; color: #fff; border: none; padding: 10px 18px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+.btn-close { background: #e2e8f0; color: #1e293b; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; }
+body.dark-theme { background: #0f172a; color: #e2e8f0; }
+body.dark-theme .container { background: #1e293b; border-color: #334155; }
+body.dark-theme .card, body.dark-theme .comment-card, body.dark-theme .modal-box { background: #0f172a; border-color: #334155; color: #e2e8f0; }
+body.dark-theme h2 { color: #60a5fa; }
+
+#theme-toggle { margin-top: 14px; padding: 8px 16px; border-radius: 20px; border: 1px solid #fff; background: rgba(255,255,255,0.15); color: #fff; cursor: pointer; font-weight: 600; }
+#theme-toggle:hover { background: #fff; color: #1e3a8a; }
+.comment-card { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 12px; margin-bottom: 10px; }
+.comment-email { font-size: 13px; color: #2563eb; margin-bottom: 4px; }
+.modal-overlay { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.65); justify-content: center; align-items: center; z-index: 1000; }
+.modal-overlay.open { display: flex; }
+.modal-box { background: #fff; color: #1e293b; padding: 24px; border-radius: 12px; width: 90%; max-width: 440px; box-shadow: 0 20px 40px rgba(0,0,0,0.25); }
+.modal-box input, .modal-box textarea { width: 100%; padding: 10px; margin: 6px 0 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+.btn-submit { background: #2563eb; color: #fff; border: none; padding: 10px 18px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+.btn-close { background: #e2e8f0; color: #1e293b; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; }
+body.dark-theme { background: #0f172a; color: #e2e8f0; }
+body.dark-theme .container { background: #1e293b; border-color: #334155; }
+body.dark-theme .card, body.dark-theme .comment-card, body.dark-theme .modal-box { background: #0f172a; border-color: #334155; color: #e2e8f0; }
+body.dark-theme h2 { color: #60a5fa; }
