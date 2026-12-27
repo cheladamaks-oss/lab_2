@@ -4,80 +4,92 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Резюме — Челяда Максим Віталійович</title>
+  <!-- 1. Зовнішній CSS (External) -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- 2. Внутрішній CSS (Internal) -->
+  <style>
+    .highlight-badge {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 4px 12px;
+      background-color: rgba(255, 255, 255, 0.18);
+      border-radius: 999px;
+      font-size: 0.9rem;
+      letter-spacing: 0.4px;
+    }
+  </style>
 </head>
 <body>
-  <header>
-    <h1>Челяда Максим Віталійович</h1>
-    <p>Студент спеціальності «Кібербезпека» | Junior Developer</p>
-    <nav>
-      <ul>
-        <li><a href="#about">Про мене</a></li>
-        <li><a href="#education">Освіта</a></li>
-        <li><a href="#skills">Навички</a></li>
-        <li><a href="#experience">Досвід та проєкти</a></li>
-        <li><a href="#contacts">Контакти</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section id="about">
-      <h2>Про мене</h2>
-      <p>
-        Студент Національного університету «Львівська політехніка» (група КБ-22з).
-        Цікавлюся кібербезпекою, веброзробкою, програмуванням на Python, C#, SQL
-        та сучасними фронтенд-технологіями.
+  <div id="cv-container">
+    <header>
+      <h1>Челяда Максим Віталійович</h1>
+      <!-- 3. Вбудований CSS (Inline) -->
+      <p style="font-size: 1.1rem; color: #dbeafe;">
+        Студент спеціальності «Кібербезпека» | Junior Developer
       </p>
-    </section>
-
-    <section id="education">
-      <h2>Освіта</h2>
-      <article>
-        <h3>Національний університет «Львівська політехніка»</h3>
-        <p><strong>Спеціальність:</strong> Кібербезпека</p>
-        <p><strong>Група:</strong> КБ-22з</p>
-        <p><strong>Період навчання:</strong> 2025 — дотепер</p>
-      </article>
-    </section>
-
-    <section id="skills">
-      <h2>Технічні навички</h2>
-      <ul>
-        <li>HTML5 (семантична розмітка), CSS3, основи адаптивної верстки</li>
-        <li>JavaScript (ES6+), React, Vite</li>
-        <li>Python, C#, SQL, Node.js (Express)</li>
-        <li>Git, GitHub, робота з терміналом та VS Code</li>
-      </ul>
-    </section>
-
-    <section id="experience">
-      <h2>Досвід та навчальні проєкти</h2>
-      <article>
-        <h3>Вебсторінка-резюме (HTML5 & React)</h3>
-        <p><em>Навчальний проєкт | 2026</em></p>
+      <span class="highlight-badge">НУ «Львівська політехніка» • Група КБ-22з</span>
+      <nav>
         <ul>
-          <li>Реалізовано семантичну HTML5-структуру документа без використання CSS/JS.</li>
-          <li>Виконано декомпозицію інтерфейсу на повторно використовувані компоненти у React + Vite.</li>
+          <li><a href="#about">Про мене</a></li>
+          <li><a href="#education">Освіта</a></li>
+          <li><a href="#skills">Навички</a></li>
+          <li><a href="#experience">Досвід та проєкти</a></li>
+          <li><a href="#contacts">Контакти</a></li>
         </ul>
-      </article>
-      <article>
-        <h3>Лабораторні проєкти з кібербезпеки на Python</h3>
-        <p><em>Навчальний проєкт | 2026</em></p>
-        <ul>
-          <li>Розроблено аналізатор надійності паролів та систему розмежування доступу.</li>
-          <li>Реалізовано хешування паролів (SHA3-224), CSV-базу та JSON-логування подій.</li>
-        </ul>
-      </article>
-    </section>
-  </main>
+      </nav>
+    </header>
 
-  <footer id="contacts">
-    <h2>Контакти</h2>
-    <ul>
-      <li>Email: <a href="mailto:max.cheliada@example.com">max.cheliada@example.com</a></li>
-      <li>GitHub: <a href="https://github.com/cheladamaks-oss" target="_blank" rel="noopener noreferrer">github.com/cheladamaks-oss</a></li>
-    </ul>
-    <p>© 2026 Челяда Максим Віталійович</p>
-  </footer>
+    <main>
+      <section id="about" class="card">
+        <h2>Про мене</h2>
+        <p>
+          Студент Національного університету «Львівська політехніка» (група КБ-22з).
+          Цікавлюся кібербезпекою, веброзробкою, програмуванням на Python, C#, SQL
+          та сучасними фронтенд-технологіями.
+        </p>
+      </section>
+
+      <section id="education" class="card">
+        <h2>Освіта</h2>
+        <article>
+          <h3>Національний університет «Львівська політехніка»</h3>
+          <p><strong>Спеціальність:</strong> Кібербезпека</p>
+          <p><strong>Група:</strong> КБ-22з</p>
+          <p><strong>Період навчання:</strong> 2025 — дотепер</p>
+        </article>
+      </section>
+
+      <section id="skills" class="card">
+        <h2>Технічні навички</h2>
+        <ul>
+          <li>HTML5 (семантична розмітка), CSS3 (Flexbox, Grid, адаптивність)</li>
+          <li>JavaScript (ES6+), React, Vite, Tailwind CSS</li>
+          <li>Python, C#, SQL, Node.js (Express)</li>
+          <li>Git, GitHub, робота з терміналом та VS Code</li>
+        </ul>
+      </section>
+
+      <section id="experience" class="card">
+        <h2>Досвід та навчальні проєкти</h2>
+        <article>
+          <h3>Вебсторінка-резюме (HTML5, CSS3, React, Tailwind)</h3>
+          <p><em>Навчальний проєкт | 2026</em></p>
+          <ul>
+            <li>Реалізовано семантичну HTML5-структуру та стилізацію на чистому CSS.</li>
+            <li>Виконано декомпозицію інтерфейсу на компоненти у React + Vite.</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <footer id="contacts">
+      <h2>Контакти</h2>
+      <p>
+        Email: <a href="mailto:max.cheliada@example.com" style="color: #93c5fd;">max.cheliada@example.com</a> |
+        GitHub: <a href="https://github.com/cheladamaks-oss" target="_blank" rel="noopener noreferrer">github.com/cheladamaks-oss</a>
+      </p>
+      <p style="margin-top: 8px; font-size: 0.85rem; opacity: 0.8;">© 2026 Челяда Максим Віталійович</p>
+    </footer>
+  </div>
 </body>
 </html>
